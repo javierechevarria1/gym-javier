@@ -53,6 +53,8 @@ En una terminal dentro de la carpeta que contiene package.json:
 
 Abre la dirección que aparece (normalmente http://127.0.0.1:5173).
 
+Para usarla desde el móvil conectado a la misma red Wi-Fi, abre la dirección LAN que muestra Vite (por ejemplo, http://192.168.1.50:5173). Si el móvil no puede conectar, permite Node/Vite a través del firewall de Windows en redes privadas. El acceso por IP HTTP funciona para desarrollo, pero la instalación PWA se recomienda en HTTPS (como Vercel) o localhost.
+
 Si todavía no configuraste Supabase, el modo local guarda los datos solo en tu navegador con IndexedDB. No hay inicio de sesión ni sincronización en ese modo. Pruébalo en tu propio dispositivo, no en un ordenador compartido. Puedes exportar una copia desde Ajustes antes de activar la nube.
 
 Comprobaciones del proyecto:
